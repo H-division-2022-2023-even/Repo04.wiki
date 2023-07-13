@@ -8,6 +8,9 @@
 |Servo base| Acrylic sheet| 0.08x0.15x0.03|1|0.4212|117MJ/kg|49.28|
 |Servo base| Screws | 0.03x0.06|4|
 
-
+## Alternate materials
+|Part name |Consumable| Specification as per BOM |Quantity |Unit Embodied energy|
+|----------|----------|--------------------------|---------|--------------------|
+|Palm |Acrylic Sheet |0.012x0.08x0.08|1|117MJ/kg|  
 
 
