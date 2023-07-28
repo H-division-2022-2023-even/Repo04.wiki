@@ -1,5 +1,5 @@
 |Part Name| Consumables| Specification as per BOM| Quantity |
-|---------|------------|------------------------|----------|
+|---------|------------|-------------------------|----------|
 |Palm|Foam sheet|0.012x0.08x0.08|1|
 |Fore Arm| Foam sheet | 0.012x0.15x0.21|1|
 |Index finger| Foam sheet| 0.075x0.012x0.012|1|
