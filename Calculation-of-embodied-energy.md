@@ -1,5 +1,5 @@
 |Part Name| Consumables |Specification as per BOM| Quantity |Total weight(kg) |Unit Embodied energy |Total Embodied energy(MJ)|
-|---------|--------------|---------------------------|----------|---------|-----------------------|------------------------|
+|---------|--------------|---------------------------|----------|---------|------------------------|------------------------|
 |Palm |Foam sheet|0.012x0.08x0.08|1|1.92|85MJ/kg|163.2|
 |Fore Arm| Foam sheet | 0.012x0.15x0.21|1|9.5|85MJ/kg|807.5|
 |Index finger| Foam sheet| 0.075x0.012x0.012|1|0.27|85MJ/kg|22.95|
